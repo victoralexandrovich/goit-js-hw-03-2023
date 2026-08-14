@@ -1,24 +1,48 @@
-Метод includes(value) перевіряє, чи присутній в масиві елемент зі значенням value, і повертає true або false відповідно. Сфера застосування цього методу зводиться до ситуацій, коли необхідно перевірити, чи присутній елемент в масиві, і не важлива його позиція (індекс).
+Під час перебирання масиву об'єктів циклом for...of відбуваються багаторазові звернення до властивостей об'єкта.
 
-const planets = ["Earth", "Mars", "Venus"];
+const books = [
+  {
+    title: "The Last Kingdom",
+    author: "Bernard Cornwell",
+    rating: 8.38,
+  },
+  {
+    title: "Beside Still Waters",
+    author: "Robert Sheckley",
+    rating: 8.51,
+  },
+];
 
-console.log(planets.includes("Earth")); // true
-console.log(planets.includes("Mars")); // true
-console.log(planets.includes("Venus")); // true
-console.log(planets.includes("Jupiter")); // false
+for (const book of books) {
+  console.log(book.title);
+  console.log(book.author);
+  console.log(book.rating);
+}
+Для того щоб скоротити кількість повторень, можна деструктуризувати властивості об'єкта у локальні змінні в тілі циклу.
+
+for (const book of books) {
+  const { title, author, rating } = book;
+
+  console.log(title);
+  console.log(author);
+  console.log(rating);
+}
+Якщо об'єкт містить небагато властивостей, деструктуризація можна виконати безпосередньо в місці оголошення змінної book.
+
+for (const { title, author, rating } of books) {
+  console.log(title);
+  console.log(author);
+  console.log(rating);
+}
 
 
-Функція checkFruit(fruit) приймає рядок з назвою фрукта (параметр fruit), і перевіряє, чи присутній такий фрукт в масиві fruits.
+Виконай рефакторинг циклу for...of таким чином, щоб в ньому використовувалася деструктуризація об'єкта.
 
-Доповни код функції таким чином, що якщо:
-
-фрукт присутній в масиві, то функція повертає true;
-фрукт відсутній в масиві, то функція повертає false.
-Оголошена функція checkFruit(fruit)
-Виклик checkFruit("plum") повертає true
-Виклик checkFruit("mandarin") повертає false
-Виклик checkFruit("pear") повертає true
-Виклик checkFruit("Pear") повертає false
-Виклик checkFruit("apple") повертає true
-Виклик функції checkFruit() з випадковим словом повертає правильне значення boolean
-У функції використовувався метод includes
+Оголошена змінна colors
+Значення змінної colors - це масив
+Оголошена змінна hexColors
+Значення змінної hexColors - це масив ["#f44336", "#2196f3", "#4caf50", "#ffeb3b"]
+Оголошена змінна rgbColors
+Значення змінної rgbColors - це масив ["244,67,54", "33,150,243", "76,175,80", "255,235,59"]
+Для перебирання масиву використовується цикл for...of
+В циклі for...of використовується деструктуризація об'єкта

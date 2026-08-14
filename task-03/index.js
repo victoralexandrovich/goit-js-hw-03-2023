@@ -1,13 +1,14 @@
-function checkStorage(available, ordered) {
-  // Change code below this line
-  if (ordered === 0) {
-    return "Your order is empty!";
-  }
+const apartment = {
+  imgUrl: "https://via.placeholder.com/640x480",
+  descr: "Spacious apartment in the city center",
+  rating: 4,
+  price: 2153,
+  tags: ["premium", "promoted", "top"],
+};
 
-  if (ordered > available) {
-    return "Your order is too large, not enough goods in stock!";
-  }
-
-  return "The order is accepted, our manager will contact you";
-  // Change code above this line
-}
+// Change code below this line
+const aptRating = apartment.rating;
+const aptDescr = apartment.descr;
+const aptPrice = apartment.price;
+const aptTags = apartment.tags;
+// Change code above this line

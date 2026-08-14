@@ -1,14 +1,7 @@
-Метод масивів join(delimiter) дозволяє з'єднати елементи масиву в рядок. У рядку елементи будуть розділені символом або групою символів, зазначених у delimiter. Тобто це зворотна операція методу рядків split(delimiter).
+Напиши функцію countProps(object), яка рахує і повертає кількість власних властивостей об'єкта в параметрі object. Використовуй змінну propCount для зберігання кількості властивостей об'єкта.
 
-const words = ["JavaScript", "is", "amazing"];
-console.log(words.join("")); // 'JavaScriptisamazing'
-console.log(words.join(" ")); // 'JavaScript is amazing'
-console.log(words.join("*")); // 'JavaScript*is*amazing'
-
-
-Доповни код функції makeStringFromArray(array, delimiter) таким чином, щоб вона повертала у змінній string результат з'єднання елементів масиву array з роздільником delimiter - рядок.
-
-Оголошена функція makeStringFromArray(array, delimiter)
-Виклик makeStringFromArray(["Mango", "hurries", "to", "the", "train"], " ") повертає "Mango hurries to the train"
-Виклик makeStringFromArray(["M", "a", "n", "g", "o"], "")) повертає "Mango"
-Виклик makeStringFromArray(["top", "picks", "for", "you"], "_") повертає "top_picks_for_you"
+Оголошена функція countProps(object)
+Виклик countProps({}) повертає 0
+Виклик countProps({ name: "Mango", age: 2 }) повертає 2
+Виклик countProps({ mail: "poly@mail.com", isOnline: true, score: 500 }) повертає 3
+Функція підраховує тільки власні властивості об'єкта

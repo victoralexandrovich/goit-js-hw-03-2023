@@ -1,9 +1,11 @@
-function makeStringFromArray(array, delimiter) {
-  let string;
+function countProps(object) {
+  let propCount = 0;
   // Change code below this line
-
-  string = array.join(delimiter);
-
+  for (const key in object) {
+    if (object.hasOwnProperty(key)) {
+      propCount += 1;
+    }
+  }
   // Change code above this line
-  return string;
+  return propCount;
 }

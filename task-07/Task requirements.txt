@@ -1,11 +1,37 @@
-Довжина масиву, тобто кількість його елементів, зберігається у властивості length. Це динамічна величина, яка змінюється автоматично під час додавання або видалення елементів.
+Операція додавання нової властивості після створення об'єкта нічим не відрізняється від зміни значення вже існуючої властивості. Якщо під час запису значення за ім'ям, така властивість відсутня в об'єкті, вона буде створена.
 
-const planets = ["Earth", "Mars", "Venus"];
-console.log(planets.length); // 3
+const book = {
+  title: "The Last Kingdom",
+  author: "Bernard Cornwell",
+  genres: ["historical prose", "adventure"],
+  public: true,
+  rating: 8.38,
+};
+
+book.pageCount = 836;
+book.originalLanguage = "en";
+book.translations = ["ua", "ru"];
+book.price = {
+  hardcover: 39,
+  softcover: 29,
+};
+
+console.log(book.pageCount); // 836
+console.log(book.originalLanguage); // "en"
+console.log(book.translations); // ["ua", "ru"]
 
 
+Додай об'єкту apartment кілька нових властивостей:
 
-Оголоси змінну fruitsArrayLength і присвой їй довжину масиву fruits, використовуючи властивість length.
-
-Оголошена змінна fruitsArrayLength
-Значення змінної fruitsArrayLength - це число 4
+area - площа в квадратних метрах, число 60;
+rooms - кількість кімнат, число 3;
+location - місце розташування квартири, об'єкт з наступними вкладеними властивостями;
+country - країна, рядок "Jamaica";
+city - місто, рядок "Kingston".
+Оголошена змінна apartment
+Значення змінної apartment - це об'єкт
+Значення вкладеної властивості area - це число 60
+Значення вкладеної властивості rooms - це число 3
+Значення вкладеної властивості location - це об'єкт
+Значення вкладеної властивості location.country - це рядок "Jamaica"
+Значення вкладеної властивості location.city - це рядок "Kingston"

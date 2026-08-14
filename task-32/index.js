@@ -1,13 +1,13 @@
-function includes(array, value) {
-  // Change code below this line
+// Change code below this line
+function addOverNum(firstNumber, ...args) {
+  let total = 0;
 
-  for (const element of array) {
-    if (element === value) {
-      return true;
+  for (const arg of args) {
+    if (arg > firstNumber) {
+      total += arg;
     }
   }
 
-  return false;
-
+  return total;
   // Change code above this line
 }

@@ -1,15 +1,25 @@
-function getCommonElements(array1, array2) {
-  // Change code below this line
+const forecast = {
+  today: {
+    low: 28,
+    high: 32,
+    icon: "https://www.flaticon.com/svg/static/icons/svg/861/861059.svg",
+  },
+  tomorrow: {
+    low: 27,
+    high: 31,
+  },
+};
+// Change code below this line
 
-  const newArray = [];
-
-  for (let i = 0; i < array1.length; i += 1) {
-    if (array2.includes(array1[i])) {
-      newArray.push(array1[i]);
-    }
-  }
-
-  return newArray;
-
-  // Change code above this line
-}
+const {
+  today: {
+    high: highToday,
+    low: lowToday,
+    icon: todayIcon = "https://www.flaticon.com/svg/static/icons/svg/2204/2204346.svg",
+  },
+  tomorrow: {
+    high: highTomorrow,
+    low: lowTomorrow,
+    icon: tomorrowIcon = "https://www.flaticon.com/svg/static/icons/svg/2204/2204346.svg",
+  },
+} = forecast;

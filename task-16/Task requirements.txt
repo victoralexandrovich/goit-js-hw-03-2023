@@ -1,12 +1,13 @@
-Напиши функцію під назвою makeArray, яка приймає три параметри: firstArray (масив), secondArray (масив) та maxLength (число). Функція повинна створювати новий масив, який містить всі елементи з firstArray, а потім всі елементи з secondArray.
+Доповни код функції countTotalSalary(salaries), яка приймає об'єкт зарплат (salaries) в якості параметра. Кожна властивість об'єкта salaries представляє ім'я співробітника та його відповідну зарплату. Функція повинна обчислити та повернути загальну суму зарплат всіх співробітників.
 
-Якщо кількість елементів у новому масиві перевищує maxLength, функція повинна повернути копію масиву з довжиною maxLength елементів.
-В іншому випадку, функція повинна повернути весь новий масив.
-Оголошена функція makeArray(firstArray, secondArray, maxLength)
-Виклик makeArray(["Mango", "Poly"], ["Ajax", "Chelsea"], 3) повертає ["Mango", "Poly", "Ajax"]
-Виклик makeArray(["Mango", "Poly", "Houston"], ["Ajax", "Chelsea"], 4) повертає ["Mango", "Poly", "Houston", "Ajax"]
-Виклик makeArray(["Mango"], ["Ajax", "Chelsea", "Poly", "Houston"], 3) повертає ["Mango", "Ajax", "Chelsea"]
-Виклик makeArray(["Earth", "Jupiter"], ["Neptune", "Uranus"], 2) повертає ["Earth", "Jupiter"]
-Виклик makeArray(["Earth", "Jupiter"], ["Neptune", "Uranus"], 4) повертає ["Earth", "Jupiter", "Neptune", "Uranus"]
-Виклик makeArray(["Earth", "Jupiter"], ["Neptune", "Uranus", "Venus"], 0) повертає []
-Виклик функції makeArray() з випадковими масивами і випадковим числом повертає правильний масив
+Поради:
+
+Ініціалізуй змінну totalSalary зі значенням 0, яка буде відповідати за загальну суму зарплат всіх співробітників.
+Використай метод Object.values() для отримання значень (зарплат) з об'єкта salaries.
+Пройдись по отриманих значеннях за допомогою циклу та додай кожне значення до змінної totalSalary.
+Поверни totalSalary як результат.
+Оголошена функція countTotalSalary(salaries)
+Виклик countTotalSalary({}) повертає 0
+Виклик countTotalSalary({ mango: 100, poly: 150, alfred: 80 }) повертає 330
+Виклик countTotalSalary({ kiwi: 200, poly: 50, ajax: 150 }) повертає 400
+Функція враховує тільки власні властивості об'єкта

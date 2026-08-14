@@ -1,16 +1,9 @@
-function findLongestWord(string) {
-  // Change code below this line
-
-  const words = string.split(" ");
-  let longestWord = words[0];
-
-  for (let i = 1; i < words.length; i += 1) {
-    if (words[i].length > longestWord.length) {
-      longestWord = words[i];
-    }
-  }
-
-  return longestWord;
-
-  // Change code above this line
-}
+const highTemperatures = {
+  yesterday: 28,
+  today: 26,
+  tomorrow: 33,
+};
+// Change code below this line
+const { yesterday, today, tomorrow } = highTemperatures;
+// Change code above this line
+const meanTemperature = (yesterday + today + tomorrow) / 3;

@@ -1,7 +1,20 @@
-const fruits = ["apple", "plum", "pear", "orange"];
+const products = [
+  { name: "Radar", price: 1300, quantity: 4 },
+  { name: "Scanner", price: 2700, quantity: 3 },
+  { name: "Droid", price: 400, quantity: 7 },
+  { name: "Grip", price: 1200, quantity: 9 },
+];
 
-for (let i = 0; i < fruits.length; i += 1) {
-  // Change this line
-  const fruit = fruits[i]; // Change this line
-  console.log(fruit);
+function getAllPropValues(propName) {
+  // Change code below this line
+  const values = [];
+
+  for (const product of products) {
+    if (propName in product) {
+      values.push(product[propName]);
+    }
+  }
+
+  return values;
+  // Change code above this line
 }

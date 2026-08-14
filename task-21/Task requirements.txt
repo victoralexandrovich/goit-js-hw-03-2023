@@ -1,13 +1,44 @@
-Напиши функцію findLongestWord(string), яка приймає довільний рядок, що складається тільки зі слів, розділених пробілом (параметр string), і повертає найдовше слово в цьому рядку.
+Складні дані завжди представлені об'єктом. Багаторазові звернення до властивостей об'єкта візуально забруднюють код.
 
-Поради:
+const book = {
+  title: "The Last Kingdom",
+  author: "Bernard Cornwell",
+  genres: ["historical prose", "adventure"],
+  public: true,
+  rating: 8.38,
+};
 
-Використовуй метод split() для розбиття рядка на масив слів за роздільником пробілу (' ').
-Ініціалізуй змінну longestWord першим словом з масиву.
-Пройдись по масиву слів за допомогою циклу та порівняй довжину кожного слова з довжиною longestWord. Якщо знайдено слово, що довше, онови змінну longestWord.
-Поверни longestWord.
-Оголошена функція findLongestWord(string)
-Виклик функції findLongestWord("The quick brown fox jumped over the lazy dog") повертає jumped
-Виклик функції findLongestWord("Google do a roll") повертає Google
-Виклик функції findLongestWord("May the force be with you") повертає force
-Виклик функції findLongestWord() з випадковим рядком повертає правильне значення
+const accessType = book.public ? "публічному" : "закритому";
+const message = `Книга ${book.title} автора ${book.author} з рейтингом ${book.rating} знаходиться в ${accessType} доступі.`;
+Деструктуризація дозволяє «розпакувати» значення властивостей об'єкта у локальні змінні. Це робить код в місці їх використання менш «шумним».
+
+const book = {
+  title: "The Last Kingdom",
+  author: "Bernard Cornwell",
+  genres: ["historical prose", "adventure"],
+  public: true,
+  rating: 8.38,
+};
+
+// Деструктуризуємо
+const { title, author, public, rating, coverImage } = book;
+console.log(coverImage); // undefined
+
+const accessType = public ? "публічному" : "закритому";
+const message = `Книга ${title} автора ${author} з рейтингом ${rating} знаходиться в ${accessType} доступі.`;
+Деструктуризація завжди знаходиться у лівій частині операції присвоєння. Змінним всередині фігурних дужок присвоюються значення властивостей об'єкта. Якщо ім'я змінної та ім'я властивості збігаються, то відбувається присвоювання, в іншому випадку їй буде присвоєно undefined. Порядок оголошення змінних у фігурних дужках не важливий.
+
+
+Надійшов триденний прогноз максимальних температур і ми рахуємо середню температуру за три дні (meanTemperature). Заміни оголошення змінних yesterday, today і tomorrow однією операцією деструктуризації властивостей об'єкта highTemperatures.
+
+Оголошена змінна highTemperatures
+Значення змінної highTemperatures - це об'єкт
+Оголошена змінна yesterday за допомогою деструктуризації
+Значення змінної yesterday - це число 28
+Оголошена змінна today за допомогою деструктуризації
+Значення змінної today - це число 26
+Оголошена змінна tomorrow за допомогою деструктуризації
+Значення змінної tomorrow - це число 33
+Оголошена змінна meanTemperature
+Значення змінної meanTemperature - це число 29
+Використовується синтаксис деструктуризації об'єкта highTemperatures

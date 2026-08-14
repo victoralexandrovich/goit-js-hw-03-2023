@@ -1,22 +1,15 @@
-Перервати виконання циклу можна в будь-який момент. Для цього існує оператор break, який повністю припиняє виконання циклу і передає управління на рядок за його тілом.
+Напиши функцію makeTask(data) яка приймає один параметр data - об'єкт з наступними властивостями.
 
-У прикладі шукаємо число 3. Щойно виконається умова if, цикл припинить своє виконання (буде перерваний).
+text - текст завдання.
+category - категорія завдання.
+priority - пріоритет завдання.
+Функція повинна створити і повернути новий об'єкт завдання, не змінюючи напряму параметр data. У новому об'єкті повинна бути властивість completed, значення якої зберігається в однойменній локальній змінній.
 
-for (let i = 0; i <= 5; i += 1) {
-  console.log(i);
+В параметрі data гарантовано буде тільки властивість text, а інші дві, category і priority, можуть бути відсутніми. Тоді, в новому об'єкті завдання, у властивостях category і priority повинні бути значення за замовчуванням, що зберігаються в однойменних локальних змінних.
 
-  if (i === 3) {
-    console.log("Знайшли число 3, перериваємо виконання циклу");
-    break;
-  }
-}
-
-console.log("Лог після циклу");
-
-Доповни код таким чином, щоб у змінну number записувалося перше число від start до end, яке ділиться на 5 без остачі.
-
-Оголошена змінна start зі значенням 6
-Оголошена змінна end зі значенням 27
-Оголошена змінна number без ініціалізації
-Підсумкове значення змінної number дорівнює 10
-В циклі for використовується break для виходу до завершення усіх ітерацій циклу
+Оголошена функція makeTask(data)
+Виклик makeTask({}) повертає { category: "General", priority: "Normal", completed: false }
+Виклик makeTask({ category: "Homemade", priority: "Low", text: "Take out the trash" }) повертає { category: "Homemade", priority: "Low", text: "Take out the trash", completed: false }
+Виклик makeTask({ category: "Finance", text: "Take interest" }) повертає { category: "Finance", priority: "Normal", text: "Take interest", completed: false }
+Виклик makeTask({ priority: "Low", text: "Choose shampoo" }) повертає { category: "General", priority: "Low", text: "Choose shampoo", completed: false }
+Виклик makeTask({ text: "Buy bread" }) повертає { category: "General", priority: "Normal", text: "Buy bread", completed: false }

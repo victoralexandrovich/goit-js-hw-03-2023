@@ -1,11 +1,10 @@
-function calculateTotalPrice(order) {
-  let total = 0;
-  // Change code below this line
-
-  for (const item of order) {
-    total += item;
-  }
+// Change code below this line
+function calculateMeanTemperature(forecast) {
+  const {
+    today: { low: todayLow, high: todayHigh },
+    tomorrow: { low: tomorrowLow, high: tomorrowHigh },
+  } = forecast;
 
   // Change code above this line
-  return total;
+  return (todayLow + todayHigh + tomorrowLow + tomorrowHigh) / 4;
 }

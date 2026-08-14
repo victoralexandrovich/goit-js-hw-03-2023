@@ -1,20 +1,24 @@
-Метод concat використовується для об'єднання двох або більше масивів. Він не змінює масив на якому викликається, а повертає новий. Порядок аргументів методу впливає на порядок елементів нового масиву.
+Якщо метод Object.keys(obj) повертає масив ключів власних властивостей об'єкта, то метод Object.values(obj) повертає масив значень його власних властивостей. Якщо в об'єкті відсутні властивості, метод Object.values(obj) поверне порожній масив.
 
-const firstArray = ["Mercury", "Venus", "Earth"];
-const secondArray = ["Mars", "Jupiter"];
-const thirdArray = ["Saturn", "Uranus", "Neptune"];
-const allPlanets = firstArray.concat(secondArray, thirdArray);
+const book = {
+  title: "The Last Kingdom",
+  author: "Bernard Cornwell",
+  rating: 8.38,
+};
+const keys = Object.keys(book);
+console.log(keys); // ["title", "author", "genres", "rating"]
 
-console.log(firstArray); // ['Mercury', 'Venus', 'Earth'];
-console.log(allPlanets); // ['Mercury', 'Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune'];
+const values = Object.values(book);
+console.log(values); // ["The Last Kingdom", "Bernard Cornwell", 8.38]
+Масив значень властивостей також можна перебрати циклом for...of, наприклад для отримання загальної суми числових значень.
 
+Запиши у змінну keys масив ключів власних властивостей об'єкта apartment, а у змінну values - масив всіх значень його властивостей. Використовуй методи Object.keys() і Object.values().
 
-Доповни код таким чином, щоб у змінній allClients утворився масив усіх елементів масивів oldClients і newClients.
-
-Оголошена змінна oldClients
-Значення змінної oldClients - це масив ["Mango", "Ajax", "Poly", "Kiwi"]
-Оголошена змінна newClients
-Значення змінної newClients - це масив ["Peach", "Houston"]
-Оголошена змінна allClients
-Значення змінної allClients - це масив ["Mango", "Ajax", "Poly", "Kiwi", "Peach", "Houston"]
-Змінній allClients присвоєний масив після застосування методу concat з правильними аргументами
+Оголошена змінна apartment
+Значення змінної apartment - це об'єкт
+Оголошена змінна keys
+Значення змінної keys - це масив ["descr", "rating", "price"]
+Оголошена змінна values
+Значення змінної values - це масив ["Spacious apartment in the city center", 4, 2153]
+Для отримання масиву ключів об'єкта apartment використовується Object.keys()
+Для отримання масиву значень об'єкта apartment використовується Object.values()

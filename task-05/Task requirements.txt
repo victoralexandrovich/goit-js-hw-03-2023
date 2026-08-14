@@ -1,22 +1,40 @@
-Для доступу до значення елемента масиву застосовують синтаксис квадратних дужок масив[індекс]. Між ім'ям змінної масиву і квадратними дужками не повинно бути пробілу.
+Другий спосіб отримати доступ до властивості об'єкта - це синтаксис об'єкт["ключ_властивості"]. Схоже на звернення до елемента масиву з відмінністю в тому, що в дужках зазначається не індекс елемента, а ім'я властивості як рядок.
 
-Увага
-Індексація елементів масиву починається з нуля.
+Синтаксис «квадратних дужок» використовується значно рідше. Як правило у випадках, коли ім'я властивості заздалегідь невідоме або воно зберігається у змінній (як значення параметра функції, наприклад).
 
-const planets = ["Earth", "Mars", "Venus"];
-planets[0]; // "Earth"
-planets[2]; // "Venus"
+На місце звернення буде повернуто значення властивості з таким ім'ям.
+Якщо в об'єкті відсутня властивість з таким ім'ям, на місце звернення повернеться undefined.
+const book = {
+  title: "The Last Kingdom",
+  author: "Bernard Cornwell",
+  genres: ["historical prose", "adventure"],
+  public: true,
+  rating: 8.38,
+};
 
+const bookTitle = book["title"];
+console.log(bookTitle); // "The Last Kingdom"
 
-Оголоси три змінні і присвой кожній з них значення, використовуючи нотацію квадратних дужок.
+const bookGenres = book["genres"];
+console.log(bookGenres); // ["historical prose", "adventure"]
 
-Ім'я змінної	Значення змінної
-firstElement	перший елемент масиву
-secondElement	другий елемент масиву
-lastElement	останній елемент масиву
-Оголошена змінна firstElement
-Значення змінної firstElement - це рядок "apple"
-Оголошена змінна secondElement
-Значення змінної secondElement - це рядок "plum"
-Оголошена змінна lastElement
-Значення змінної lastElement - це рядок "orange"
+const propKey = "author";
+const bookAuthor = book[propKey];
+console.log(bookAuthor); // "Bernard Cornwell"
+
+Доповни код, присвоївши оголошеним змінним вирази звернення до відповідних властивостей об'єкта apartment, використовуючи синтаксис «квадратних дужок».
+
+aptRating - рейтинг;
+aptDescr - опис;
+aptPrice - ціна;
+aptTags - теги.
+Оголошена змінна apartment
+Значення змінної apartment - це об'єкт
+Оголошена змінна aptRating
+Значення змінної aptRating - це 4
+Оголошена змінна aptDescr
+Значення змінної aptDescr - це "Spacious apartment in the city center"
+Оголошена змінна aptPrice
+Значення змінної aptPrice - це 2153
+Оголошена змінна aptTags
+Значення змінної aptTags - це ["premium", "promoted", "top"]

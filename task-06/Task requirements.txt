@@ -1,12 +1,30 @@
-На відміну від рядків, елементи масиву можна змінювати, звернувшись до них за індексом і присвоївши інше значення.
+Після того як об'єкт створений, значення його властивостей можна змінити. Для цього необхідно звернутися до них за ім'ям, наприклад, «через крапку», і присвоїти нове значення.
 
-const numbers = [1, 2, 3, 4, 5];
-numbers[0] = 7;
-numbers[2] = 14;
-console.log(numbers); // [7, 2, 14, 4, 5];
+const book = {
+  title: "The Last Kingdom",
+  author: "Bernard Cornwell",
+  genres: ["historical prose", "adventure"],
+  public: true,
+  rating: 8.38,
+};
 
+book.rating = 9;
+book.public = false;
+book.genres.push("drama");
 
-Виконай перевизначення значення елементів з індексами 1 і 3. Заміни "plum" на "peach", а "orange" на "banana".
+console.log(book.rating); // 9
+console.log(book.public); // false
+console.log(book.genres); // ["historical prose", "adventure", "drama"]
 
-Оголошена змінна fruits
-Значення змінної fruits - це масив ["apple", "peach", "pear", "banana"]
+Доповни код, оновивши значення властивостей об'єкта apartment:
+
+ціну у властивості price на 5000;
+рейтинг квартири у властивості rating на 4.7;
+ім'я власника у вкладеній властивості name на "Henry Sibola";
+масив тегів у властивості tags, додавши в кінець рядок "trusted".
+Оголошена змінна apartment
+Значення змінної apartment - це об'єкт
+Значення вкладеної властивості price - це число 5000
+Значення вкладеної властивості rating - це число 4.7
+Значення вкладеної властивості name - це рядок "Henry Sibola"
+Значення вкладеної властивості tags - це масив ["premium", "promoted", "top", "trusted"]
